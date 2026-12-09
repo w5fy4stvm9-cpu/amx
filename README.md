@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the original work by **Peter Cawley** (GitHub: [corsix](https://github.com/corsix)), from [corsix/amx](https://github.com/corsix/amx). All credit goes to him. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 Contemporary M1 / M2 / M3 / M4 machines from Apple have (at least) four different ways for low-level programmers to perform heavy computations:
 1. Standard ARMv8 SIMD/NEON vector instructions on CPU cores (128 bits wide, issue [up to four per cycle on Firestorm](https://dougallj.github.io/applecpu/firestorm-simd.html))
 2. Apple's undocumented AMX instructions, issued from CPU, executed on a special accelerator execution unit
