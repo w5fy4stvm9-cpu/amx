@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [corsix](https://github.com/corsix) project's [amx](https://github.com/corsix/amx). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 > **Credit:** This is a copy of the original work by **Peter Cawley** (GitHub: [corsix](https://github.com/corsix)), from [corsix/amx](https://github.com/corsix/amx). All credit goes to him. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
 
 Contemporary M1 / M2 / M3 / M4 machines from Apple have (at least) four different ways for low-level programmers to perform heavy computations:
